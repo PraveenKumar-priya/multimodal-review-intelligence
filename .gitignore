@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Data and models stay out of Git
+/data/
+/images/
+*.jsonl
+*.zip
+*.pt
+*.pth
+*.bin
+*.safetensors
